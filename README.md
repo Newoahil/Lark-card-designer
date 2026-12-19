@@ -64,6 +64,8 @@ Lark-card-designer/
     adapters/
     docs/
     scripts/
+  docs/adr/
+  openwiki/
   scripts/
 ```
 
@@ -75,6 +77,19 @@ Lark-card-designer/
 - `lark-card-designer/scripts/`：文档抓取脚本
 - `scripts/sync_skill_copies.ps1`：将源 Skill 同步并校验到 Codex 与 `.cc-switch` 的 skills 目录
 - `scripts/check_skill_json2_compatibility.ps1`：静态检查运行时 Skill，防止伪组件名和伪 JSON 回归
+- `docs/adr/`：ADR 索引、现状盘点与决策约定；当前尚无 ADR
+- `openwiki/index.md`：最小 OpenWiki 导航首页；未生成完整 wiki 页面
+
+## 文档与治理
+
+本仓自 2026-09-28 起停更，当前只维护文档入口，不改动 Skill 规则。项目记忆随仓库提交（个人仓约定）。
+
+- [ADR 索引](docs/adr/README.md)：决策记录约定、现状盘点与最小补齐项；当前尚无 ADR。
+- [OpenWiki 首页](openwiki/index.md)：仓库导航与停更说明；未生成完整 wiki 页面。
+- [Feishu/Lark 官方文档索引](lark-card-designer/docs/INDEX.md)：118 份抓取文档的来源清单。
+- [Skill 入口](lark-card-designer/SKILL.md)：运行时工作流、交付门禁和 reference 路由。
+
+仓库没有 CI；文档改动按 [ADR 索引](docs/adr/README.md) 中的“验证方式”手动检查。
 
 ## 在 Codex 中使用
 
@@ -242,7 +257,21 @@ Lark-card-designer/
     adapters/
     docs/
     scripts/
+  docs/adr/
+  openwiki/
+  scripts/
 ```
+
+## Documentation And Governance
+
+This repository has been dormant since 2026-09-28. Only documentation entry points are maintained; Skill rules are unchanged. Project memory is committed with the repository, per the personal-repository convention.
+
+- [ADR index](docs/adr/README.md): decision-record conventions, current inventory, and the minimal completion list. No ADRs are recorded yet.
+- [OpenWiki home](openwiki/index.md): repository navigation and dormancy note; no generated wiki pages.
+- [Feishu/Lark documentation index](lark-card-designer/docs/INDEX.md): source list for the 118 captured documents.
+- [Skill entry](lark-card-designer/SKILL.md): runtime workflow, delivery gates, and reference routing.
+
+There is no CI. Documentation changes are verified with the manual checks in the [ADR index](docs/adr/README.md).
 
 ## Usage
 
